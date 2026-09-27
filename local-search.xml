@@ -4,6 +4,60 @@
   
   
   <entry>
+    <title>Overleaf写作攻略-Figures(3)</title>
+    <link href="/2026/09/28/Overleaf%E5%86%99%E4%BD%9C%E6%94%BB%E7%95%A5-Figures(3)/"/>
+    <url>/2026/09/28/Overleaf%E5%86%99%E4%BD%9C%E6%94%BB%E7%95%A5-Figures(3)/</url>
+    
+    <content type="html"><![CDATA[<meta name="referrer" content="no-referrer"><p><strong>1. 如何画出双坐标轴图？</strong></p><p>所有数据都存放在一张表格里面，先选择一部分数据画单坐标轴的图</p><p>生成图片之后，工具栏“插入”-“新图层”</p><p>在图片左上角的图层序号“1”那里单击右键选择“图表绘制”</p><p>在弹出窗口中依次选择绘图类型、数据源，在下方“绘图”中可以调整数据源的叠放次序</p><p>此时将出现双坐标轴重叠，需要单独点击坐标轴来调整内容及颜色</p><p>PS. </p><ul><li>横坐标代表种类的时候，要设置成[0,x]</li><li>目前还不能自由地调整数据柱的间距，暂时采用的方法是在数据表中加入空白行&#x2F;列</li></ul><p><strong>2. 如何画出小提琴图？</strong></p><p>选择“绘图”-“统计图”-“小提琴图”，有多种不同类型的小提琴图可选</p><p>小提琴图的形状、宽度和统计采用的拟合方式等设置有关，双击图片选择“分布”</p><p><strong>3. 如何画出CDF图？</strong></p><p>法1：直接生成CDF数据表，按照折线图的形式绘图</p><p>法2：采用origin内置的统计方法，选择工具栏中的“统计”-“描述统计”-“分布拟合”-“绘图”</p><p>​  勾选“累积分布直方图”+“整合同类图形于一图中”</p><p>​  此时CDF图会出现在和数据表同一层级的统计报告中</p><p>PS. origin内置的拟合函数画出来的图有时候会有点奇怪，而且可能发生横纵坐标轴倒置，所以更倾向于法1</p>]]></content>
+    
+    
+    <categories>
+      
+      <category>Acedemic</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>Overleaf</tag>
+      
+      <tag>LaTex</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>Overleaf写作攻略-标红</title>
+    <link href="/2026/09/28/Overleaf%E5%86%99%E4%BD%9C%E6%94%BB%E7%95%A5-%E6%A0%87%E7%BA%A2/"/>
+    <url>/2026/09/28/Overleaf%E5%86%99%E4%BD%9C%E6%94%BB%E7%95%A5-%E6%A0%87%E7%BA%A2/</url>
+    
+    <content type="html"><![CDATA[<meta name="referrer" content="no-referrer"><p>修改论文的时候需要标红相关内容：</p><figure class="highlight latex"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs latex"><span class="hljs-keyword">\textcolor</span>&#123;red&#125;&#123;...&#125;<br></code></pre></td></tr></table></figure><p>提交论文的时候一般需要提交标红和无标红两个版本，在main.tex最前面添加一行内容即可得到无标红版本：</p><figure class="highlight latex"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs latex"><span class="hljs-keyword">\colorlet</span>&#123;red&#125;&#123;black&#125;<br></code></pre></td></tr></table></figure>]]></content>
+    
+    
+    <categories>
+      
+      <category>Acedemic</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>Overleaf</tag>
+      
+      <tag>LaTex</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
     <title>无尽夏</title>
     <link href="/2026/07/04/%E6%97%A0%E5%B0%BD%E5%A4%8F/"/>
     <url>/2026/07/04/%E6%97%A0%E5%B0%BD%E5%A4%8F/</url>
